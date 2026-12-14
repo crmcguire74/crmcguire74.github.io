@@ -231,10 +231,12 @@ export const CAREER_TIMELINE: CareerRole[] = [
     metricBadge: 'WiseOS',
     metricLabel: 'Unified Advisor & Client Platform',
     summary:
-      'Transforming a disconnected Wealth Advisor application ecosystem into one comprehensive Next.js and React platform on Azure—layered over AI agents that synthesize transcripts and client data across advisor and client workflows.',
+      'Unifying Salesforce, eMoney, Tamarac, and ad hoc Excel advisor workflows into one Next.js and React platform on Azure, layered with AI agents that synthesize advisor–client transcripts and client data. Covering CTO-level architecture, vendor, and security responsibilities following the CTO’s departure.',
     highlights: [
       'Architecting the unified WiseOS platform in Next.js and React on Azure to streamline end-to-end Advisor and Client workflows.',
       'Deploying AI agents that analyze transcripts and client data to prepare advisors, coach teams toward high-impact client interactions, and accelerate prospect and firm acquisitions.',
+      'Made the platform audit-ready by bringing Compliance into the delivery lifecycle and launching the platform’s initial penetration test, setting the security baseline for future external clients.',
+      'Created the WiseOS design system and interviewed 10+ advisor teams to map workflows and gather MVP feedback for the roadmap.',
       'Rebuilt a custom executive reporting solution as a micro-UI React app synchronized with Monday.com for tailored C-suite visualizations and insights.',
       'Serving on the firm’s AI Advisory Board to guide responsible AI governance, lead strategy, and educate teams on new AI initiatives.',
     ],
@@ -253,7 +255,7 @@ export const CAREER_TIMELINE: CareerRole[] = [
       'Spearheading end-to-end application development strategy across multiple business lines—architecting scalable solutions, mentoring cross-functional teams, and embedding AI across the SDLC.',
     highlights: [
       'Accelerated product feature delivery by 30% through AI training, prompt engineering standards, and GPT/Claude/LLM workflows.',
-      'Transformed teams from siloed and reactive to collaborative and forward-thinking with structured career ladders.',
+      'Led a 10-person application design and development team across Chicago and London, moving teams from siloed and reactive to collaborative with structured career ladders.',
       'Deprecated legacy systems while aligning application architecture directly to business strategy and stakeholder outcomes.',
     ],
     domain: 'Wealth Management & Institutional Finance',
@@ -264,11 +266,11 @@ export const CAREER_TIMELINE: CareerRole[] = [
     era: 'Observability & Engineering Culture',
     period: '2021 – 2023',
     company: 'Akuna Capital',
-    title: 'Head of UX / UI Design and Development',
+    title: 'VP of Engineering and UX/UI Design',
     metricBadge: '+25%',
     metricLabel: 'Product Delivery Acceleration',
     summary:
-      'Serving as VP of Engineering, UX/UI Design, and Director of Front-End Development—unifying fragmented engineering workflows and establishing career paths for technology teams.',
+      'Built and scaled a 15-person product and engineering team across 20+ trading applications—unifying fragmented engineering workflows and establishing career paths for technology teams.',
     highlights: [
       'Consolidated distributed application logs into a unified real-time observability dashboard.',
       'Cultivated a knowledge-sharing engineering culture that reduced onboarding time and lifted team satisfaction.',
@@ -282,7 +284,7 @@ export const CAREER_TIMELINE: CareerRole[] = [
     era: 'Design Systems & Distributed Resilience',
     period: '2019 – 2021',
     company: 'SpiderRock Platform',
-    title: 'Director of Application Engineering',
+    title: 'Director of Product, Design and Engineering',
     metricBadge: '100%',
     metricLabel: 'Design System Adoption',
     summary:

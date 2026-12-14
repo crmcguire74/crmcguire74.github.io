@@ -28,8 +28,8 @@ const HERO_CAPABILITIES: { icon: IconName; line1: string; line2: string }[] = [
 const MARQUEE_ITEMS = [
   'Savant Wealth · Director of WiseOS Platform',
   'Mesirow · SVP Head of Applications',
-  'Akuna Capital · Head of UX/UI & Frontend',
-  'SpiderRock · Director of Application Engineering',
+  'Akuna Capital · VP of Engineering and UX/UI Design',
+  'SpiderRock · Director of Product, Design and Engineering',
   'Citadel · Director of UX/UI Design & Development',
   'Purdue University · B.S. Computer & Electrical Engineering',
 ];
